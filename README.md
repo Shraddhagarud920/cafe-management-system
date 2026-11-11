@@ -1,4 +1,4 @@
-# ☕ Full-Stack Cafe Management Microservices Ecosystem
+# ☕ SmartCafe Microservises Platform
 
 A completely decoupled, distributed full-stack enterprise administration application engineered using **React**, **Spring Boot**, and **MySQL**. The ecosystem tracks real-time business telemetry metrics, declarative inter-service data dependencies, and transactional order fulfillment pipelines.
 
